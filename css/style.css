@@ -45,19 +45,8 @@ a:hover { color: var(--violet); }
 .skills-grid p { font-size: .95rem; }
 
 
-/* Card styling */
-.card {
-  background: var(--bg-light);
-  border-radius: 12px;
-  padding: 2rem;
-  margin: 1rem auto;
-  max-width: 840px;
-  box-shadow: 0 4px 12px rgba(0,0,0,.15);
-  transition: transform .2s, box-shadow .2s;
-}
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 18px rgba(0,0,0,.2);
-}
 
+
+/* Card styling */
+/* No card styling – sections are full-width */
 
