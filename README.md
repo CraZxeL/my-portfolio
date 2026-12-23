@@ -1,32 +1,26 @@
 # Axl Rose Perez Aquino – Portfolio
 
-A minimal, dark‑violet single‑page portfolio that can be deployed to GitHub Pages.
+A refined, elegant portfolio without a profile photo placeholder. The design focuses on a dark‑violet palette, subtle animations, and a clean, modern layout.
 
-## Quick start
-
-```bash
-# Clone the repo
-git clone https://github.com/<your-username>/portfolio.git
-cd portfolio
-
-# Optional: run a local server
-python -m http.server 8000
-# or using Node
-npx serve .
+### File structure
+```
+portfolio/
+├─ index.html
+├─ css/style.css
+├─ js/main.js
+└─ README.md
 ```
 
-## Deploy to GitHub Pages
+### Usage
+1. Replace the contact links inside `index.html`.
+2. Commit the folder to a GitHub repo and enable Pages → Source: `main` → `/`.
+3. Your portfolio will be live at `https://<your-username>.github.io/portfolio`.
 
-1. Push the repo to GitHub under `username/portfolio`.
-2. In the repo settings → Pages → Source: choose `main` → `/ (root)`.
-3. GitHub will build and publish at `https://username.github.io/portfolio`.
+### Highlights
+- Removed unnecessary profile picture block.
+- Smooth‑scroll navigation.
+- Fade‑in sections on scroll.
+- Fully responsive, mobile‑first design.
+- All assets bundled locally – no external dependencies.
 
-## Customization
-
-- Replace `assets/profile.jpg` with your photo.
-- Edit `index.html` content to match your résumé details.
-- Adjust the color palette in `css/style.css` if you wish.
-
-## License
-
-MIT © 2026 Axl Rose Perez Aquino
+Enjoy the elegant, minimal portfolio!
